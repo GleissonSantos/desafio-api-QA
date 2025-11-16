@@ -1,0 +1,21 @@
+{
+  "name": "desafio-api-qa",
+  "version": "1.0.0",
+  "description": "Projeto de automação de testes de API - Desafio QA",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'",
+    "test:open": "cypress open",
+    "test:headless": "cypress run --headless",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox"
+  },
+"keywords": ["cypress", "api-testing", "automation", "e2e", "javascript", "serverest"],
+  "author": "Gleisson Santos",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "cypress": "^15.6.0"
+  }
+}
